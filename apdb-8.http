@@ -1,0 +1,6 @@
+@apdb_8_HostAddress = http://localhost:5062
+
+GET {{apdb_8_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
